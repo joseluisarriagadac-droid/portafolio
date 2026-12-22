@@ -1,9 +1,10 @@
 body{
-    font-family:cursive;
-    background-color:#07080c;
-    color:#7DF9FF;
-    line-height: 1.6;   
-    margin:0; 
+    font-family:"Trebuchet MS", "Segoe UI", sans-serif;/*tipo letra*/
+    background-color:#07080c;/*color de fondo*/
+    color:#7DF9FF;/*color texto*/
+    line-height: 1.6;/*interlineado*/   
+    margin:0; /*margen de la ventana*/
+    font-size:16px; /*tamaño letra*/
 }
 #mains{/*centrado del main (donde esta todo el cuerpo de la pag*/
     max-width:900px;
@@ -64,7 +65,7 @@ body{
     list-style:none;   /* Quita los puntitos */
     gap: 40px;          /* Separación entre cada enlace */
     margin: 0;
-    padding: 0;
+    padding: 0;font-size:20px; /*tamaño letra*/
     
 }
 
