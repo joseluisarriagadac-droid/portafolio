@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla Notas</title>
+</head>
+
+<body>
+    <header>
+        <h1>Colegio libritos magicos</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Concentracion de notas</h2>
+
+            <table border="1">
+                <caption>alumno</caption><!--titulo de tabla (no es parte de)-->
+
+                <thead>
+                    <tr>
+                        <th colspan="6">Notas Jose Luis Arriagada</th>
+                    </tr>
+                    <tr>
+                        <th scope="col">asignatura </th>
+                        <th scope="col">Nta 1</th>
+                        <th scope="col">Nta 2</th>
+                        <th scope="col">Nta 3</th>
+                        <th scope="col">Nta 4</th>
+                        <th scope="col">Prom</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Matematica</td>
+                        <td>3.2</td>
+                        <td>2.9</td>
+                        <td>6.8</td>
+                        <td>6.3</td>
+                        <td>4.8</td>
+
+                    </tr>
+
+                    <tr>
+                        <td>Lenguaje</td>
+                        <td>4.2</td>
+                        <td>2.0</td>
+                        <td>7.0</td>
+                        <td>5.1</td>
+                        <td>4.6</td>
+                    </tr>
+
+                    <tr>
+                        <td>Historia</td>
+                        <td>1.0</td>
+                        <td>5.8</td>
+                        <td>5.1</td>
+                        <td>5.5</td>
+                        <td>4.4</td>
+                    </tr>
+
+                    <tr>
+                        <td>Ingles</td>
+                        <td>3.0</td>
+                        <td>2.8</td>
+                        <td>5.1</td>
+                        <td>6.5</td>
+                        <td>4.4</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="5"><strong>Promedio general</strong></td>
+                        <td><strong>4.6</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Director Conchita<br>
+            Año 2077
+        </p>
+    </footer>
+</body>
+
+</html>
